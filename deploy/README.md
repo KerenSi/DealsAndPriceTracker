@@ -1,5 +1,10 @@
 # Deploying to AWS
 
+> **Retired (December 2026).** The AWS deployment was shut down and the automatic deploy
+> workflow (`.github/workflows/deploy.yml`) was removed. This folder is kept for reference and
+> so the Terraform state on the owner's machine can still run `terraform destroy`. To deploy
+> again, restore the workflow from git history and follow the setup below.
+
 One small EC2 host runs the whole stack with Docker Compose: Postgres, the Spring Boot
 backend, the Next.js frontend and Caddy, which serves HTTPS with an automatic Let's Encrypt
 certificate (browser push alerts need HTTPS). Only ports 80 and 443 are open; the backend
