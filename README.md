@@ -180,8 +180,9 @@ Set `GEMINI_API_KEY` (free from Google AI Studio) to enable chat and `TELEGRAM_B
 
 ## Deploying
 
-The app runs on AWS on a single EC2 host (about $25/month) with HTTPS and automatic deploys
-from `main`. See [deploy/README.md](deploy/README.md).
+The app no longer runs on AWS, and merges to `main` no longer deploy anywhere. Run it locally
+with Docker Compose as described above. `deploy/` keeps the old AWS setup (Terraform, production
+Compose file) for reference and for `terraform destroy`; see [deploy/README.md](deploy/README.md).
 
 ## API
 
